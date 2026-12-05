@@ -110,5 +110,12 @@
     "borrow_date": "2026-12-05",
     "due_date": "2026-12-12",
     "return_date": "2026-12-05"
+  },
+  {
+    "item_id": "B1001",
+    "member_id": "P101",
+    "borrow_date": "2026-12-05",
+    "due_date": "2026-12-19",
+    "return_date": null
   }
 ]

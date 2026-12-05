@@ -3,9 +3,9 @@
     "member_id": "P101",
     "name": "sara sinaei",
     "active_loans": [
-      "B1001",
       "M2001",
-      "B1004"
+      "B1004",
+      "B1001"
     ]
   },
   {
@@ -55,6 +55,11 @@
   {
     "member_id": "P108",
     "name": "mahsa abbasi",
+    "active_loans": []
+  },
+  {
+    "member_id": "P109",
+    "name": "taha rezaeian",
     "active_loans": []
   }
 ]
