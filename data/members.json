@@ -1,0 +1,65 @@
+[
+  {
+    "member_id": "P101",
+    "name": "sara sinaei",
+    "active_loans": [
+      "M2001",
+      "B1004",
+      "B1001"
+    ]
+  },
+  {
+    "member_id": "P102",
+    "name": "ali rezaei",
+    "active_loans": [
+      "B1002",
+      "B1001",
+      "B1005"
+    ]
+  },
+  {
+    "member_id": "P103",
+    "name": "zahra akbari",
+    "active_loans": [
+      "B1001",
+      "B1005",
+      "B1003"
+    ]
+  },
+  {
+    "member_id": "P104",
+    "name": "reza abedi",
+    "active_loans": [
+      "B1005",
+      "M2006"
+    ]
+  },
+  {
+    "member_id": "P105",
+    "name": "mina nouri",
+    "active_loans": [
+      "B1005",
+      "M2006"
+    ]
+  },
+  {
+    "member_id": "P106",
+    "name": "Mehdi Moradi",
+    "active_loans": []
+  },
+  {
+    "member_id": "P107",
+    "name": "mohamad hasani",
+    "active_loans": []
+  },
+  {
+    "member_id": "P108",
+    "name": "mahsa abbasi",
+    "active_loans": []
+  },
+  {
+    "member_id": "P109",
+    "name": "taha rezaeian",
+    "active_loans": []
+  }
+]

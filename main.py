@@ -81,7 +81,7 @@ if __name__ == "__main__":
     try:
         main()
     except KeyboardInterrupt:       # Ctrl+C
-        ui.print("\n[yellow]Interrupted. Goodbye![/yellow]")
+        console.print("\n[yellow]Interrupted. Goodbye![/yellow]")
     finally:
         if getattr(sys, "frozen", False):   # Keep console open in .exe version
 

@@ -1,0 +1,121 @@
+[
+  {
+    "item_id": "B1001",
+    "member_id": "P101",
+    "borrow_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": "2026-12-03"
+  },
+  {
+    "item_id": "B1002",
+    "member_id": "P102",
+    "borrow_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": null
+  },
+  {
+    "item_id": "M2001",
+    "member_id": "P101",
+    "borrow_date": "2026-11-20",
+    "due_date": "2026-11-26",
+    "return_date": null
+  },
+  {
+    "item_id": "B1001",
+    "member_id": "P102",
+    "borrow_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": null
+  },
+  {
+    "item_id": "B1001",
+    "member_id": "P103",
+    "borrow_date": "2026-12-01",
+    "due_date": "2026-12-14",
+    "return_date": null
+  },
+  {
+    "item_id": "B1004",
+    "member_id": "P101",
+    "borrow_date": "2026-11-16",
+    "due_date": "2026-11-30",
+    "return_date": null
+  },
+  {
+    "item_id": "B1005",
+    "member_id": "P104",
+    "borrow_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": null
+  },
+  {
+    "item_id": "B1005",
+    "member_id": "P103",
+    "borrow_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": null
+  },
+  {
+    "item_id": "B1005",
+    "member_id": "P102",
+    "borrow_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": null
+  },
+  {
+    "item_id": "B1005",
+    "member_id": "P105",
+    "borrow_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": null
+  },
+  {
+    "item_id": "B1003",
+    "member_id": "P103",
+    "borrow_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": null
+  },
+  {
+    "item_id": "M2006",
+    "member_id": "P105",
+    "borrow_date": "2026-12-03",
+    "due_date": "2026-12-10",
+    "return_date": null
+  },
+  {
+    "item_id": "M2006",
+    "member_id": "P104",
+    "borrow_date": "2026-11-03",
+    "due_date": "2026-11-10",
+    "return_date": null
+  },
+  {
+    "item_id": "M2005",
+    "member_id": "P106",
+    "borrow_date": "2026-12-03",
+    "due_date": "2026-12-10",
+    "return_date": "2026-12-03"
+  },
+  {
+    "item_id": "B1001",
+    "member_id": "P107",
+    "borrow_date": "2026-11-10",
+    "due_date": "2026-11-24",
+    "return_date": "2026-12-05"
+  },
+  {
+    "item_id": "M1001",
+    "member_id": "P108",
+    "borrow_date": "2026-12-05",
+    "due_date": "2026-12-12",
+    "return_date": "2026-12-05"
+  },
+  {
+    "item_id": "B1001",
+    "member_id": "P101",
+    "borrow_date": "2026-12-05",
+    "due_date": "2026-12-19",
+    "return_date": null
+  }
+]
