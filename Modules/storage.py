@@ -33,9 +33,9 @@ def load_items():
     items = []
     for item_dict in raw_data:
         if "isbn" in item_dict:
-            items.append(Book(**item_dict))
+            items.append(Book.from_dict(item_dict))
         elif "issue" in item_dict:
-            items.append(Magazine(**item_dict))
+            items.append(Magazine.from_dict(item_dict))
     return items
 
 def save_items(items):
