@@ -1,0 +1,128 @@
+[
+  {
+    "item_id": "B1001",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "copies": 3,
+    "available": 2,
+    "isbn": "9780132350884",
+    "type": "Book"
+  },
+  {
+    "item_id": "B1002",
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "copies": 2,
+    "available": 1,
+    "isbn": "9780201616224",
+    "type": "Book"
+  },
+  {
+    "item_id": "B1003",
+    "title": "Design Patterns",
+    "author": "Erich Gamma",
+    "copies": 3,
+    "available": 2,
+    "isbn": "9780201633610",
+    "type": "Book"
+  },
+  {
+    "item_id": "B1004",
+    "title": "Introduction to Algorithms",
+    "author": "Thomas H. Cormen",
+    "copies": 3,
+    "available": 1,
+    "isbn": "9780262033848",
+    "type": "Book"
+  },
+  {
+    "item_id": "B1005",
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "copies": 6,
+    "available": 3,
+    "isbn": "9781593279288",
+    "type": "Book"
+  },
+  {
+    "item_id": "B1006",
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "copies": 3,
+    "available": 3,
+    "isbn": "9780201485677",
+    "type": "Book"
+  },
+  {
+    "item_id": "M2001",
+    "title": "National Geographic",
+    "author": "Various",
+    "copies": 3,
+    "available": 2,
+    "issue": "Oct 2026",
+    "type": "Magazine"
+  },
+  {
+    "item_id": "M2002",
+    "title": "Tech Edge",
+    "author": "various",
+    "copies": 3,
+    "available": 2,
+    "issue": "fall 2026",
+    "type": "Magazine"
+  },
+  {
+    "item_id": "M-2003",
+    "title": "Success way",
+    "author": "various",
+    "copies": 4,
+    "available": 3,
+    "issue": "Nov 2026",
+    "type": "Magazine"
+  },
+  {
+    "item_id": "M2006",
+    "title": "Cinema News",
+    "author": "Various",
+    "copies": 2,
+    "available": 0,
+    "issue": "Summer 2026",
+    "type": "Magazine"
+  },
+  {
+    "item_id": "M1005",
+    "title": "New Art",
+    "author": "Various",
+    "copies": 3,
+    "available": 3,
+    "issue": "Oct 2026",
+    "type": "Magazine"
+  },
+  {
+    "item_id": "M2005",
+    "title": "Smart Future",
+    "author": "Various",
+    "copies": 2,
+    "available": 2,
+    "issue": "Fall 2025",
+    "type": "Magazine"
+  },
+  {
+    "item_id": "M2006",
+    "title": "politics",
+    "author": "various",
+    "copies": 2,
+    "available": 2,
+    "issue": "Jan 2025",
+    "type": "Magazine"
+  },
+  {
+    "item_id": "M1001",
+    "title": "Future of computer science",
+    "author": "Daniel Robert",
+    "copies": 2,
+    "available": 2,
+    "issue": "Dec 2024",
+    "type": "Magazine"
+  }
+]
