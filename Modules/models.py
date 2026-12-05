@@ -112,7 +112,8 @@ class Magazine(LibraryItem):
             author=data["author"],
             copies=data["copies"],
             available=data.get("available"),
-            issue=data["issue"],
+            issue =data["issue"],
+            
         )
 
 
@@ -132,11 +133,20 @@ class Member:
         return False
 
     def to_dict(self):
+        # We only store item IDs (strings) in active_loans to keep JSON clean and compatible
+        loans_list = []
+        for loan in self.active_loans:
+            if hasattr(loan, 'item_id'):
+                loans_list.append(loan.item_id)
+            else:
+                loans_list.append(loan)
+
         return {
             "member_id": self.member_id,
             "name": self.name,
-            "active_loans": self.active_loans,
+            "active_loans": loans_list
         }
+
 
     @classmethod
     def from_dict(cls, data_dic):
@@ -159,22 +169,22 @@ class Loan:
         self.due_date = due_date
         self.return_date = return_date
 
+
     def days_late(self):
-        today = date.today()
-        due = date.fromisoformat(self.due_date)
-        if self.return_date is None:
-            diff = (today - due).days
+        try:
+            today = date.today()
+            due = date.fromisoformat(self.due_date)
+            if self.return_date is None:
+                diff = (today - due).days
+            else:
+                diff = (date.fromisoformat(self.return_date) - due).days
+
             if diff < 0:
                 return 0
             else:
                 return diff
-        else:
-            return_date = date.fromisoformat(self.return_date)
-            diff = (return_date - due).days
-            if diff < 0:
-                return 0
-            else:
-                return diff
+        except ValueError:
+            return 0
 
     def is_overdue(self):
         if self.days_late() > 0:
@@ -212,10 +222,38 @@ class Library:
         self.loans = loans
 
     def add_item(self, item):
+        new_id = str(item.item_id).strip().upper()
+
+        for existing_item in self.items:
+            existing_id = str(existing_item.item_id).strip().upper()
+
+            if existing_id == new_id:
+                return False
+
         self.items.append(item)
+        return True
 
     def register_member(self, member):
+        # Normalize new member ID (ensure it starts with P)
+        raw_id = str(member.member_id).strip().upper()
+        if raw_id.startswith("P"):
+            digits_part = raw_id.lstrip("P").lstrip("-").strip()
+            new_id = f"P{digits_part}"
+        else:
+            new_id = f"P{raw_id}"
+            
+        # Update member's id to standardized format
+        member.member_id = new_id
+
+        # Check if ID already exists
+        for existing_member in self.members:
+            existing_id = str(existing_member.member_id).strip().upper()
+            if existing_id == new_id:
+                return False  # Already exists
+
         self.members.append(member)
+        return True
+
 
     def search(self, keyword):
         keyword = keyword.lower()
@@ -280,7 +318,8 @@ class Library:
             item.item_id, member.member_id, borrow_date, due_date, None
         )
         self.loans.append(new_loan)
-        member.active_loans.append(new_loan)
+        member.active_loans.append(item.item_id)
+
         return new_loan
 
     def return_item(self, item, member):
@@ -290,10 +329,17 @@ class Library:
                 and loan.member_id == member.member_id
                 and loan.return_date is None
             ):
-                item.available += 1
+                if item.available < item.copies:
+                    item.available += 1
+
                 loan.return_date = date.isoformat(date.today())
-                if loan in member.active_loans:
-                    member.active_loans.remove(loan)
+
+                # Remove returned item from member active loans
+                target_id = str(item.item_id).upper()
+                for loan_id in list(member.active_loans):
+                    if str(loan_id).upper() == target_id:
+                        member.active_loans.remove(loan_id)                  
+
                 days_late = loan.days_late()
                 fine_per_days = item.fine_per_day()
                 if days_late > 0:
@@ -303,10 +349,19 @@ class Library:
                 return late_penalty
         return None
 
+    # Returns all loans that are overdue
     def overdue_report(self):
         overdue_loans = []
         for loan in self.loans:
             if loan.return_date is None and loan.is_overdue():
                 overdue_loans.append(loan)
         return overdue_loans
+
+    # Returns all loans that have not been returned 
+    def get_active_loans(self):
+        active_loans = []
+        for loan in self.loans:
+            if loan.return_date is None:
+                active_loans.append(loan)
+        return active_loans
 
